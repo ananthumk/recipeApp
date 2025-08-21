@@ -8,8 +8,8 @@ const Banner = () => {
         
     </div>
     <div className="relative z-1 conatiner m-auto px-4 h-full flex flex-col justify-center items-center">
-        <h1 className="text-5xl z-1 text-white text-center font-extrabold">Kitchen Chronicles</h1>
-        <p className="text-xl mt-4 text-white text-center">Discover, manage, and organize your favorite recipes with our comprehensive dashboard</p>
+        <h1 className="text-2xl md:text-5xl z-1 text-white text-center font-extrabold">Kitchen Chronicles</h1>
+        <p className="text-lg md:text-xl mt-4 text-white text-center">Discover, manage, and organize your favorite recipes with our comprehensive dashboard</p>
     </div>
     </>
   )
