@@ -3,7 +3,8 @@ import mongoose from 'mongoose'
 const recipeSchema = new mongoose.Schema({
     Contient: {type: String},
     Country_State: {type: String},
-    cuisine: {type: String},
+    cuisine: {type: String,},
+    title: {type: String,},
     URL: {type: String},
     rating: {type: Number},
     prep_time: {type: Number},
